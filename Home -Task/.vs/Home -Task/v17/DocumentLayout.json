@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\home -task\\home -task\\rent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|solutionrelative:home -task\\rent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\home -task\\home -task\\carsalesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|solutionrelative:home -task\\carsalesystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\home -task\\home -task\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|solutionrelative:home -task\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\home -task\\home -task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|solutionrelative:home -task\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\home -task\\home -task\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A237B5BE-ECD1-4B2D-9811-2B7EA43A7B2E}|Home -Task\\Home -Task.csproj|solutionrelative:home -task\\bank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\Car.cs",
+              "RelativeDocumentMoniker": "Home -Task\\Car.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\Car.cs",
+              "RelativeToolTip": "Home -Task\\Car.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:45:12.735Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Rent.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\Rent.cs",
+              "RelativeDocumentMoniker": "Home -Task\\Rent.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\Rent.cs",
+              "RelativeToolTip": "Home -Task\\Rent.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:44:23.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarSaleSystem.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\CarSaleSystem.cs",
+              "RelativeDocumentMoniker": "Home -Task\\CarSaleSystem.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\CarSaleSystem.cs",
+              "RelativeToolTip": "Home -Task\\CarSaleSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:43:37.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bank.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\Bank.cs",
+              "RelativeDocumentMoniker": "Home -Task\\Bank.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\Bank.cs",
+              "RelativeToolTip": "Home -Task\\Bank.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAuwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:42:53.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\Program.cs",
+              "RelativeDocumentMoniker": "Home -Task\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\Home -Task\\Home -Task\\Program.cs",
+              "RelativeToolTip": "Home -Task\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:42:15.419Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
